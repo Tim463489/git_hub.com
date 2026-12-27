@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(36, 91, 209);
+    color: rgb(191, 236, 255);
+    display: grid;
+    place-items: center;
+}
+
+.container{
+    background-color: rgb(18, 183, 212);
+    max-width: 80vw;
+    display: grid;
+    place-items: center;
+}
+
+.card{
+    max-width: 90% ;
+    background-color: rgb(13, 84, 172);
+    padding: 2%;
+}
+
+img {
+    width: 280px;
+    height: 420px;
+    float: left;
+    margin: 3%;
+}
+h2 {
+  font-family: "Rubik Distressed", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+ p {
+  font-family: "Shafarik", system-ui;
+  font-weight: 400;
+
+}
+
+
+
+
+
+
+
+
+
+
